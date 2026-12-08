@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ikilonova.github.io/demo-kb-seaside/sitemap.xml
+Sitemap: https://ikcventures.github.io/demo-kb-seaside/sitemap.xml
